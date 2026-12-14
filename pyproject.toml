@@ -1,0 +1,4 @@
+[project]
+name = "sidis"
+version = "0.1.0"
+description = "sidis: compact text utility for indent detect (python)"
